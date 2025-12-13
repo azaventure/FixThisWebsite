@@ -53,6 +53,35 @@
                 settings. Good job.
             </p>
         </div>
+        <h2>Font Size</h2>
+        <p>
+            The font here is so small! Font size is incredibly important to get right, because people
+            have a wide variety of vision capabilities. Browsers can usually zoom in and out, but it's
+            a good practice to make your website large enough to be read without needing to do that.
+        </p>
+        <p>Can you choose a good font size? Make sure not to go too big.</p>
+        <input type="radio" id="font-small" name="font-size" value="small">
+        <label for="font-small" style="font-size:small">Small</label><br>
+        <input type="radio" id="font-medium" name="font-size" value="medium">
+        <label for="font-medium" style="font-size:large">Medium</label><br>
+        <input type="radio" id="font-large" name="font-size" value="large">
+        <label for="font-large" style="font-size:xx-large">Large</label><br>
+        <br>
+        <div id="size-feedback" class="feedback-box">
+            <p>
+                This is looking a lot better. The medium size works well here, it's big enough to be
+                read comfortably without being overwhelming.
+            </p>
+            <p>
+                The small size is way too small to be read even by some people with normal vision.
+                You would have to zoom in to actually read it well, and we don't want that. 
+            </p>
+            <p>
+                While the large size is technically readable, it's way too big and overwhelming to
+                the user. It also makes it more distracting for people who want to focus on the content
+                as a whole.
+            </p>
+        </div>
         <h2>Colors</h2>
         <p>The colors on this website are all wrong. The red is way too harsh on my eyes.</p>
         <p>
@@ -91,14 +120,87 @@
             <p>
                 The light yellow is the sweet spot. It provides enough contrast to make the text
                 readable, while also being easy on the eyes. It's also not completely white, so that
-                the contrast isn't as striking. We're doing good!
+                the contrast isn't as striking. 
             </p>
         </div>
-
-        <!-- TODO -->
-        <!-- Colors -->
-        <!-- Font Size -->
-        <!-- Image Descriptions -->
+        <br>
+        <p>
+            Let's do the background colors next. We can have a gradient and still be accessible, but 
+            these colors have very sharp contrast.
+        </p>
+        <input type="radio" id="bg-gradient-1" name="bg-color" value="gradient1">
+        <label for="bg-gradient-1" style="background: linear-gradient(to right, #25283D, #5DB7DE);">Dark Blue to Light Blue</label><br>
+        <input type="radio" id="bg-gradient-2" name="bg-color" value="gradient2">
+        <label for="bg-gradient-2" style="background: linear-gradient(to right, #00ff00, #ff0000);">Solid Green to Solid Red</label><br>
+        <input type="radio" id="bg-gradient-3" name="bg-color" value="gradient3">
+        <label for="bg-gradient-3" style="background: linear-gradient(to right, #f700ff, #ffff00);">Hot Pink to Bright Yellow</label><br>
+        <br>
+        <div id="background-feedback" class="feedback-box">
+            <p>
+                This is a lot better. The dark blue to light blue is a good option; 
+                it's two shades of the same color, and neither are too bright.
+            </p>
+            <p>
+                The red to green gradient is not a good choice, as once again it can be very difficult
+                for people with red-green color blindness to see between the two colors. Both colors
+                are also very bright, which can be harsh on the eyes.
+            </p>
+            <p>
+                The yellow to pink gradient is almost a good choice, but again the colors are very bright
+                and it can be hard to focus when there is that much of a contrast in the background.
+            </p>
+            <p>We're doing good!</p>
+        </div>
+        <br>
+        <h2>Image Descriptions</h2>
+        <img src="assets/catpic.webp" alt="" width="50%" style="text-align: center">
+        <i><p id="cat-description">Above is a picture of my cat. He is there.</p></i>
+        <p>
+            Look. I love this picture of my cat. I really do. But I don't think this description is
+            cutting it.
+        </p>
+        <p>
+            Proper image descriptions are important for accessibility, as they provide context
+            for users who may not be able to see the image. A good description should explain
+            the most important details of a picture, using specific adjectives and verbs. If there
+            is a single important detail in the image that isn't being described, it isn't a 
+            good description.
+        </p>
+        <p>I've written some possible other answers. Choose one that might be better suited.</p>
+        <input type="radio" id="desc1" name="image-desc" value="desc1">
+        <label for="desc1">
+            Above is a picture of an orange cat sitting on a wooden floor. Its eyes are 
+            closed and it has a calm facial expression. Its paws are tucked under its body.
+            The cat has darker orange stripes as well as brighter white stripes. There is fur
+            sticking out of its ears.
+        </label><br>
+        <input type="radio" id="desc2" name="image-desc" value="desc2">
+        <label for="desc2">Above is a picture of my cat. He is there.</label><br>
+        <input type="radio" id="desc3" name="image-desc" value="desc3">
+        <label for="desc3">
+            Above is a picture of an absolutely adorable cat who I love so much. The way
+            he is sitting is so cute, I just want to hug him forever!!!
+        </label><br>
+        <br>
+        <div id="description-feedback" class="feedback-box">
+            <p>That's so much better!</p>
+            <p>
+                This description has it all. It lists the big, important details first, then moves on
+                to the smaller details. It describes what the cat is doing, its colors, as well as the
+                floor that it's sitting on, which is an equally important detail to provide.
+            </p>
+            <p>
+                The second description is the original one, which has nothing. There are no details
+                provided besides that there is a cat. We don't know what it is, what it looks like, or
+                what it's doing.
+            </p>
+            <p>
+                The third description provides a lot of subjectivity. While I agree that the cat
+                is adorable, it's not a detail of the image that provides any information to someone
+                who needs it. There is a lot of emotion provided, when the goal of the description
+                is to inform.
+            </p>
+        </div>
     </div>
 </body>
 
